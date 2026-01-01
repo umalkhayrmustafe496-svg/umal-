@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Nursing Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #ffffff;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    /* NAVIGATION */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 10%;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      z-index: 1000;
+    }
+
+    nav h2 {
+      color: #5aaee6;
+      font-size: 1.3rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      color: #5aaee6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7ecbff, #cfeeff);
+      color: white;
+      padding: 120px 20px 80px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 70px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.3rem;
+      color: #5aaee6;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .skill-box h3 {
+      color: #5aaee6;
+      margin-bottom: 15px;
+    }
+
+    .timeline {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .timeline-item {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-left: 5px solid #2b7cff;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .social {
+      text-align: center;
+    }
+
+    .social a {
+      display: inline-block;
+      margin: 10px 15px;
+      text-decoration: none;
+      color: white;
+      background: #7ecbff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .social a:hover { background: #5aaee6; }
+
+    footer {
+      background: #1c1c1c;
+      color: #bbb;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    @media(max-width: 768px) {
+      nav { flex-direction: column; gap: 10px; }
+      header h1 { font-size: 2.2rem; }
+      section { padding: 50px 6%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>UMALKHYR</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <h1>UMALKHYR</h1>
+  <p>Compassionate and dedicated nurse committed to providing high-quality patient care, promoting health, and supporting individuals and families through every stage of healing.</p>
+</header>
+
+<section id="about">
+  <div class="section-title"><h2>About Me</h2></div>
+  <div class="about">
+    <div>
+      <p>I am a professional nurse with a deep passion for patient-centered care, community health, and holistic healing.</p>
+      <p>I am recognized for my empathy, patience, and ability to remain calm under pressure.</p>
+      <p>I continuously seek opportunities to learn, grow, and contribute positively to healthcare teams.</p>
+    </div>
+    <img src="Female nurse wearing surgery mask  _ Premium Vector.jpeg">
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-title"><h2>Core Nursing Skills</h2></div>
+  <div class="skills">
+    <div class="skill-box"><h3>Patient Care</h3><p>Providing compassionate, safe, and effective care.</p></div>
+    <div class="skill-box"><h3>Clinical Procedures</h3><p>Medication administration, wound care, infection control.</p></div>
+    <div class="skill-box"><h3>Communication</h3><p>Clear communication with patients and healthcare teams.</p></div>
+    <div class="skill-box"><h3>Teamwork</h3><p>Collaborating with doctors and healthcare staff.</p></div>
+    <div class="skill-box"><h3>Emergency Response</h3><p>Calm response in emergency situations.</p></div>
+    <div class="skill-box"><h3>Record Keeping</h3><p>Accurate documentation of patient records.</p></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-title"><h2>Education & Diploma</h2></div>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>Diploma in Nursing</h3>
+      <p><strong>Institution:</strong> GOLIS universty/ Institute</p>
+      <p><strong>Year:</strong> 2021 – 2024</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title"><h2>Accomplishments</h2></div>
+  <div class="timeline">
+    <div class="timeline-item">Recognized for excellence in patient care.</div>
+    <div class="timeline-item">Completed hospital internship successfully.</div>
+    <div class="timeline-item">Participated in community health programs.</div>
+    <div class="timeline-item">Maintained ethical healthcare standards.</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-title"><h2>Gallery</h2></div>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1576765607924-3f7b8410a787">
+    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309">
+    <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3">
+    <img src="Dream job.jpeg">
+    <img src="download.jpeg">
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title"><h2>Social Media & Contact</h2></div>
+  <div class="social">
+    <a href="#">LinkedIn</a>
+    <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
+    <a href="#">Email</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 UMALKHR | Nursing Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+
